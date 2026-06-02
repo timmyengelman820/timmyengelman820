@@ -1,13 +1,13 @@
-# Hey, I'm Timmy 👋
+# Hey, I'm Timmy
 
 I'm a high school student and incoming CS freshman at **UT Austin**, passionate about building things at the intersection of AI, machine learning, and cybersecurity.
 
 ## About Me
 
-- 🚀 Founder of **Moonbird AI** — building AI-powered tools to help teams work smarter
-- 🎓 Heading to UT Austin in the fall to study Computer Science
-- 🤖 Interested in AI agents, LLMs, and applied machine learning
-- 🔐 Exploring cybersecurity and how it intersects with modern AI systems
+- Committed to UT Austin  to study Computer Science
+- Interested in AI agents, LLMs, and applied machine learning
+- Exploring cybersecurity and how it intersects with modern AI systems
+- Intern of **Moonbird AI** — building AI-powered tools to help teams work smarter
 
 ## Projects
 
